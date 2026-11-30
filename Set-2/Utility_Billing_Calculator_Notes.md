@@ -1,10 +1,4 @@
-# Utility Billing Calculator – Notes and Test Values
-
-## Run
-
-```bash
-python Utility_Billing_Calculator.py
-```
+# Utility Billing Calculator 
 
 The program prints a 12-month statement and a sample bill, then accepts readings until `q` is entered. The interactive readings use the domestic category, no late surcharge, and an online-payment rebate.
 
@@ -40,27 +34,3 @@ Late surcharge: 5% of energy charge plus fixed charge. Online rebate: 2% of the 
 | 400 | Rs. 1,200.00 |
 | 401 | Rs. 1,206.00 |
 
-## Sample interactive run
-
-```text
-Units (or q): 100
-Total amount: Rs. 197.00
-
-Units (or q): -5
-Invalid reading: units cannot be negative.
-
-Units (or q): abc
-Invalid reading. Enter a number or q.
-
-Units (or q): q
-Reading entry stopped.
-```
-
-## Task coverage
-
-- `if-elif`: progressive four-slab energy calculation.
-- `match/case`: category fixed charges.
-- Operator precedence: explicit parentheses for surcharge and rebate calculation.
-- `for`: 12-month consumption statement.
-- `while`: accepts readings until `q`; rejects invalid input.
-- f-strings: formatted bill and statement output.

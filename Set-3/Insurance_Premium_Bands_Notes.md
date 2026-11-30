@@ -1,10 +1,4 @@
-# Insurance Premium Bands – Notes and Test Cases
-
-## Run
-
-```bash
-python Insurance_Premium_Bands.py
-```
+# Insurance Premium Bands 
 
 ## Rule assumptions
 

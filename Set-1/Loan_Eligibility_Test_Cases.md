@@ -25,8 +25,3 @@
 
 These thresholds, except the age range, are assumptions for this programming exercise.
 
-## Run
-
-```bash
-python Loan_Eligibility_Engine.py
-```
